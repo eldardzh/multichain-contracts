@@ -1,17 +1,12 @@
-<div align="center">
+<!-- animated-project-banner -->
+<p align="center"><img src="assets/project-banner.svg" width="100%" alt="Smart contracts — Solidity, Anchor, Move and Tact"></p>
+<!-- /animated-project-banner -->
 
-```
-   ██████╗██╗  ██╗ █████╗ ██╗███╗   ██╗███████╗
-  ██╔════╝██║  ██║██╔══██╗██║████╗  ██║██╔════╝
-  ██║     ███████║███████║██║██╔██╗ ██║███████╗
-  ██║     ██╔══██║██╔══██║██║██║╚██╗██║╚════██║
-  ╚██████╗██║  ██║██║  ██║██║██║ ╚████║███████║
-   ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚══════╝
-```
+<div align="center">
 
 # Multichain Smart Contracts Portfolio
 
-#### Solidity · Anchor · Move · FunC.
+#### Solidity · Anchor · Move · Tact.
 #### Production contracts across **EVM · Solana · Sui · TON.**
 
 [![Status](https://img.shields.io/badge/status-shipped-b9ff66?style=for-the-badge&labelColor=060607)](#)
@@ -73,7 +68,7 @@ the other three too.
 
 | Project | What it is |
 |---|---|
-| **Sui Modules** | Move modules and integration scripts for Sui-based products. |
+| **TRUTH Staking** | Seasonal staking, weighted positions, time locks and reward accounting in Move. |
 | **Sui Toolkit** | Companion modules to the Sui product line. |
 
 **Stack:** Move · Sui SDK · TypeScript SDKs.
@@ -82,13 +77,13 @@ See also: [`sui-onchain-toolkit`](https://github.com/eldardzh/sui-onchain-toolki
 
 ---
 
-## TON (FunC / Tact)
+## TON (Tact)
 
 | Project | What it is |
 |---|---|
 | **TON Launchpad Contracts** | Sale / claim / vesting logic for the [TON Launchpad](https://github.com/eldardzh/ton-launchpad). |
 
-**Stack:** FunC · Tact · TON SDK · TypeScript.
+**Stack:** Tact · TON SDK · TypeScript.
 
 ---
 
